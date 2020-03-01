@@ -444,7 +444,7 @@ https://github.com/merbanan/rtl_433</span></div>
 <div class="MsoNoSpacing">
 <span style="font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;"><u>You will need to switch branches before executing all
 of those commands</u>.<span style="mso-spacerun: yes;">&nbsp; </span>If I remember
-correctly, perform the command “<span style="color: #00b050;">git checkout -b
+correctly, perform the command “<span style="color: #00b050;">git checkout
 feat-atlas</span>” immediately after the “<span style="color: #00b050;">cd
 rtl_433</span>” command.</span></div>
 <div class="MsoNoSpacing">
