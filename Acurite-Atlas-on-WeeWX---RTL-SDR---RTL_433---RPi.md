@@ -640,6 +640,7 @@ properly, I needed to edit the deltas section of the weewx.conf file:</span></di
 <div class="MsoNoSpacing">
 <span style="background: silver; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;"><span style="mso-spacerun: yes;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>rain = rain_total</span></div>
 <div class="MsoNoSpacing">
+<span style="backgr
 <span style="background: silver; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;"><span style="mso-spacerun: yes;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Lightning_Strikes = strikes_total</span></div>
 <div class="MsoNoSpacing">
 <span style="background: silver; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;"><span style="mso-spacerun: yes;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>strike_distance = strike_dist</span></div>
