@@ -428,6 +428,8 @@ https://github.com/merbanan/rtl_433</span></div>
 <div class="MsoNoSpacing">
 <span style="color: #00b050; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;">cd rtl_433</span></div>
 <div class="MsoNoSpacing">
+<span style="color: #00b050; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;">git checkout feat-atlas</span></div>
+<div class="MsoNoSpacing">
 <span style="color: #00b050; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;">mkdir build</span></div>
 <div class="MsoNoSpacing">
 <span style="color: #00b050; font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;">cd build</span></div>
@@ -641,10 +643,4 @@ humidity.00BC.AcuriteLightningPacket<span style="mso-spacerun: yes;">&nbsp;&nbsp
 <span style="font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif; mso-no-proof: yes;"></span></div>
 <div class="MsoNoSpacing" style="text-align: left;">
 <span style="font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif;"><a href="https://github.com/ChrisM510/AtlasWeeWX/wiki/Acurite-Atlas-on-WeeWX-RTL-SDR-RTL_433-RPi-(Page-2)">To Page 2</a></span></div>
-<div align="center" class="MsoNoSpacing" style="text-align: center;">
-<span style="font-family: &quot;arial&quot; , &quot;helvetica&quot; , sans-serif; mso-no-proof: yes;"></span></div>
-<div align="center" class="MsoNoSpacing" style="text-align: center;">
-<br /></div>
-<div align="center" class="MsoNormal" style="text-align: center;">
-<span style="mso-no-proof: yes;"></span><b><span style="font-size: 12.0pt; line-height: 107%;"></span></b></div>
-
+<div align="cente
